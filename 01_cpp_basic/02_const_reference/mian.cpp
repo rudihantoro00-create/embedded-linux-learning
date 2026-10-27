@@ -1,9 +1,13 @@
 #include <iostream>
 int sensor1 = 100;
 int sensor2 = 200;
-
+int num;
 int main()
 {
+    int& ref = num;
+    int* g = &num;
+
+
     int  *const  p= &sensor1; //p这个地址变量是不可变的
     std::cout << "sensor1 = " << sensor1 << std::endl;
     *p=300; //OK
